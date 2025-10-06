@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaudhary Chairs - Premium Furniture Collection</title>
+    <meta name="description" content="Discover our premium collection of chairs - Office, Normal, and Daily Use chairs designed for comfort and style.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-chair"></i>
+                    Chaudhary Chairs
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <a href="cart.html" class="cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero">
+        <div class="slider-container">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>Premium Office Chairs</h1>
+                    <p>Experience ultimate comfort and productivity with our ergonomic office chair collection</p>
+                    <a href="shop.html" class="btn btn-large">Shop Now</a>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>Modern Living Room Chairs</h1>
+                    <p>Transform your living space with our stylish and comfortable seating solutions</p>
+                    <a href="shop.html" class="btn btn-large">Explore Collection</a>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>Dining Room Excellence</h1>
+                    <p>Create memorable dining experiences with our elegant and durable dining chairs</p>
+                    <a href="shop.html" class="btn btn-large">View Products</a>
+                </div>
+            </div>
+            
+            <!-- Slide 4 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>Outdoor Comfort</h1>
+                    <p>Enjoy the outdoors in style with our weather-resistant outdoor chair collection</p>
+                    <a href="shop.html" class="btn btn-large">Discover More</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slider Controls -->
+        <button class="slider-arrow prev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-arrow next">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <!-- Slider Dots -->
+        <div class="slider-controls">
+            <span class="slider-dot active" data-slide="0"></span>
+            <span class="slider-dot" data-slide="1"></span>
+            <span class="slider-dot" data-slide="2"></span>
+            <span class="slider-dot" data-slide="3"></span>
+        </div>
+    </section>
+
+    <!-- Chair Categories Section -->
+    <section class="section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Chair Collections</h2>
+                <p>Discover our carefully curated selection of premium chairs</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <!-- Office Chairs -->
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Office Chairs" class="card-image">
+                    <div class="card-content">
+                        <h3 class="card-title">Office Chairs</h3>
+                        <p class="card-description">Ergonomic designs for maximum productivity and comfort during long work hours.</p>
+                        <a href="shop.html?category=office" class="btn btn-outline">View Collection</a>
+                    </div>
+                </div>
+                
+                <!-- Normal Chairs -->
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Normal Chairs" class="card-image">
+                    <div class="card-content">
+                        <h3 class="card-title">Normal Chairs</h3>
+                        <p class="card-description">Classic and versatile chairs perfect for any room in your home or office.</p>
+                        <a href="shop.html?category=normal" class="btn btn-outline">View Collection</a>
+                    </div>
+                </div>
+                
+                <!-- Daily Use Chairs -->
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Daily Use Chairs" class="card-image">
+                    <div class="card-content">
+                        <h3 class="card-title">Daily Use Chairs</h3>
+                        <p class="card-description">Durable and comfortable chairs designed for everyday use in any setting.</p>
+                        <a href="shop.html?category=daily" class="btn btn-outline">View Collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section" style="background: #f8f9fa;" data-aos="fade-up">
+        <div class="container">
+            <div class="section-title">
+                <h2>Chairs Samples</h2>
+                <p>Handpicked favorites from our collection</p>
+            </div>
+            
+            <!-- Office Chairs Row -->
+            <div class="mb-4" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="text-center mb-3">Office Chairs</h3>
+                <div class="grid grid-3">
+                    <div class="card" data-product-id="1">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Executive Office Chair" class="card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Executive Office Chair</h4>
+                            <div class="card-price">$299.99</div>
+                            <p class="card-description">Premium leather executive chair with lumbar support</p>
+                            <div class="card-actions">
+                                <button class="btn add-to-cart">Add to Cart</button>
+                                <button class="btn btn-outline" onclick="openModal({id: 1, title: 'Executive Office Chair', price: '$299.99', image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80', description: 'Premium leather executive chair with lumbar support and adjustable height.'})">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-product-id="2">
+                        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Ergonomic Office Chair" class="card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Ergonomic Office Chair</h4>
+                            <div class="card-price">$199.99</div>
+                            <p class="card-description">Mesh back chair designed for all-day comfort</p>
+                            <div class="card-actions">
+                                <button class="btn add-to-cart">Add to Cart</button>
+                                <button class="btn btn-outline" onclick="openModal({id: 2, title: 'Ergonomic Office Chair', price: '$199.99', image: 'https://images.unsplash.com/photo-1592078615290-033ee584e267?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80', description: 'Mesh back chair designed for all-day comfort with adjustable armrests.'})">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-product-id="3">
+                        <img src="https://images.unsplash.com/photo-1541558869434-2840d308329a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Modern Office Chair" class="card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Modern Office Chair</h4>
+                            <div class="card-price">$249.99</div>
+                            <p class="card-description">Sleek design with premium materials</p>
+                            <div class="card-actions">
+                                <button class="btn add-to-cart">Add to Cart</button>
+                                <button class="btn btn-outline" onclick="openModal({id: 3, title: 'Modern Office Chair', price: '$249.99', image: 'https://images.unsplash.com/photo-1541558869434-2840d308329a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80', description: 'Sleek design with premium materials and adjustable features.'})">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Normal Chairs Row -->
+            <div class="mb-4" data-aos="fade-up" data-aos-delay="200">
+                <h3 class="text-center mb-3">Normal Chairs</h3>
+                <div class="grid grid-3">
+                    <div class="card" data-product-id="4">
+                        <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Classic Wooden Chair" class="card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Classic Wooden Chair</h4>
+                            <div class="card-price">$89.99</div>
+                            <p class="card-description">Timeless wooden chair with comfortable cushion</p>
+                            <div class="card-actions">
+                                <button class="btn add-to-cart">Add to Cart</button>
+                                <button class="btn btn-outline" onclick="openModal({id: 4, title: 'Classic Wooden Chair', price: '$89.99', image: 'https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80', description: 'Timeless wooden chair with comfortable cushion and sturdy construction.'})">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-product-id="5">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dining Chair" class="card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Dining Chair</h4>
+                            <div class="card-price">$79.99</div>
+                            <p class="card-description">Elegant dining chair for your dining room</p>
+                            <div class="card-actions">
+                                <button class="btn add-to-cart">Add to Cart</button>
+                                <button class="btn btn-outline" onclick="openModal({id: 5, title: 'Dining Chair', price: '$79.99', image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80', description: 'Elegant dining chair perfect for your dining room with comfortable seating.'})">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-product-id="6">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Accent Chair" class="card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Accent Chair</h4>
+                            <div class="card-price">$129.99</div>
+                            <p class="card-description">Stylish accent chair for living room</p>
+                            <div class="card-actions">
+                                <button class="btn add-to-cart">Add to Cart</button>
+                                <button class="btn btn-outline" onclick="openModal({id: 6, title: 'Accent Chair', price: '$129.99', image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80', description: 'Stylish accent chair perfect for your living room with modern design.'})">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Daily Use Chairs Row -->
+            <div class="mb-4" data-aos="fade-up" data-aos-delay="300">
+                <h3 class="text-center mb-3">Daily Use Chairs</h3>
+                <div class="grid grid-3">
+                    <div class="card" data-product-id="7">
+                        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Comfort Chair" class="card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Comfort Chair</h4>
+                            <div class="card-price">$69.99</div>
+                            <p class="card-description">Everyday comfort for any room</p>
+                            <div class="card-actions">
+                                <button class="btn add-to-cart">Add to Cart</button>
+                                <button class="btn btn-outline" onclick="openModal({id: 7, title: 'Comfort Chair', price: '$69.99', image: 'https://images.unsplash.com/photo-1592078615290-033ee584e267?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80', description: 'Everyday comfort chair perfect for any room in your home.'})">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-product-id="8">
+                        <img src="https://images.unsplash.com/photo-1541558869434-2840d308329a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Study Chair" class="card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Study Chair</h4>
+                            <div class="card-price">$59.99</div>
+                            <p class="card-description">Perfect for study and work sessions</p>
+                            <div class="card-actions">
+                                <button class="btn add-to-cart">Add to Cart</button>
+                                <button class="btn btn-outline" onclick="openModal({id: 8, title: 'Study Chair', price: '$59.99', image: 'https://images.unsplash.com/photo-1541558869434-2840d308329a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80', description: 'Perfect study chair for comfortable work and study sessions.'})">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-product-id="9">
+                        <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Casual Chair" class="card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Casual Chair</h4>
+                            <div class="card-price">$49.99</div>
+                            <p class="card-description">Relaxed seating for casual use</p>
+                            <div class="card-actions">
+                                <button class="btn add-to-cart">Add to Cart</button>
+                                <button class="btn btn-outline" onclick="openModal({id: 9, title: 'Casual Chair', price: '$49.99', image: 'https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80', description: 'Relaxed seating chair perfect for casual use around the house.'})">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Chaudhary Chairs?</h2>
+                <p>We're committed to providing the best furniture experience</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div style="font-size: 3rem; color: #3498db; margin-bottom: 1rem;">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>Free delivery on all orders over $100</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div style="font-size: 3rem; color: #3498db; margin-bottom: 1rem;">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>Only the finest materials and craftsmanship</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div style="font-size: 3rem; color: #3498db; margin-bottom: 1rem;">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Product Details -->
+    <div class="modal">
+        <div class="modal-content">
+            <!-- Content will be dynamically inserted here -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Chaudhary Chairs</h3>
+                    <p>Your trusted partner for premium furniture solutions. We bring comfort, style, and quality to every space.</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="#" style="margin-right: 1rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="margin-right: 1rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="margin-right: 1rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <a href="shop.html?category=office">Office Chairs</a>
+                    <a href="shop.html?category=normal">Normal Chairs</a>
+                    <a href="shop.html?category=daily">Daily Use Chairs</a>
+                    <a href="shop.html?category=outdoor">Outdoor Chairs</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Furniture Street, City, State 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@chaudharychairs.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Chaudhary Chairs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

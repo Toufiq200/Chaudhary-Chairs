@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Chaudhary Chairs | Get in Touch</title>
+    <meta name="description" content="Contact Chaudhary Chairs for inquiries, support, or custom furniture requests. We're here to help you find the perfect chair.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-chair"></i>
+                    Chaudhary Chairs
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li>
+                        <a href="cart.html" class="cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section" style="padding-top: 120px; background: #f8f9fa;">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2" style="gap: 4rem; align-items: start;">
+                <!-- Contact Form -->
+                <div data-aos="fade-right">
+                    <h2 style="margin-bottom: 2rem;">Send us a Message</h2>
+                    <form id="contact-form" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                            <div class="form-error" id="name-error">Please enter your full name</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                            <div class="form-error" id="email-error">Please enter a valid email address</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-input">
+                            <div class="form-error" id="phone-error">Please enter a valid phone number</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject *</label>
+                            <select id="subject" name="subject" class="form-input" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="product">Product Question</option>
+                                <option value="order">Order Support</option>
+                                <option value="custom">Custom Furniture</option>
+                                <option value="warranty">Warranty Claim</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="form-error" id="subject-error">Please select a subject</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" name="message" class="form-textarea" rows="5" required placeholder="Tell us how we can help you..."></textarea>
+                            <div class="form-error" id="message-error">Please enter your message</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <input type="checkbox" id="newsletter" name="newsletter" style="margin: 0;">
+                                <span>Subscribe to our newsletter for updates and offers</span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-large">Send Message</button>
+                    </form>
+                </div>
+                
+                <!-- Contact Information -->
+                <div data-aos="fade-left">
+                    <h2 style="margin-bottom: 2rem;">Get in Touch</h2>
+                    
+                    <div style="margin-bottom: 3rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                            <div style="width: 50px; height: 50px; background: #3498db; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 style="margin: 0 0 0.5rem 0;">Visit Our Showroom</h4>
+                                <p style="margin: 0; color: #7f8c8d;">123 Furniture Street<br>City, State 12345<br>United States</p>
+                            </div>
+                        </div>
+                        
+                        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                            <div style="width: 50px; height: 50px; background: #27ae60; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 style="margin: 0 0 0.5rem 0;">Call Us</h4>
+                                <p style="margin: 0; color: #7f8c8d;">+1 (555) 123-4567<br>Mon-Fri: 9AM-6PM<br>Sat: 10AM-4PM</p>
+                            </div>
+                        </div>
+                        
+                        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                            <div style="width: 50px; height: 50px; background: #e74c3c; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 style="margin: 0 0 0.5rem 0;">Email Us</h4>
+                                <p style="margin: 0; color: #7f8c8d;">info@chaudharychairs.com<br>support@chaudharychairs.com<br>sales@chaudharychairs.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Contact Options -->
+                    <div style="background: #f8f9fa; padding: 2rem; border-radius: 12px; margin-bottom: 2rem;">
+                        <h3 style="margin-bottom: 1rem;">Quick Contact</h3>
+                        <p style="margin-bottom: 1.5rem; color: #7f8c8d;">Need immediate assistance? Use these quick contact methods:</p>
+                        
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <button class="btn" onclick="openWhatsApp('Hello! I have a question about your chairs. Can you help me?')" style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                                <i class="fab fa-whatsapp"></i>
+                                WhatsApp Chat
+                            </button>
+                            
+                            <button class="btn btn-outline" onclick="window.open('tel:+15551234567')" style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                                <i class="fas fa-phone"></i>
+                                Call Now
+                            </button>
+                            
+                            <button class="btn btn-outline" onclick="window.open('mailto:info@chaudharychairs.com')" style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                                <i class="fas fa-envelope"></i>
+                                Send Email
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Business Hours -->
+                    <div style="background: #f8f9fa; padding: 2rem; border-radius: 12px;">
+                        <h3 style="margin-bottom: 1rem;">Business Hours</h3>
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <div style="display: flex; justify-content: space-between;">
+                                <span>Monday - Friday</span>
+                                <span>9:00 AM - 6:00 PM</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span>Saturday</span>
+                                <span>10:00 AM - 4:00 PM</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span>Sunday</span>
+                                <span>Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: #f8f9fa;" data-aos="fade-up">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our products and services</p>
+            </div>
+            
+            <div class="grid grid-2" style="gap: 2rem;">
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-content">
+                        <h4>What is your return policy?</h4>
+                        <p>We offer a 30-day return policy for all unused items in their original packaging. Custom orders are not eligible for returns.</p>
+                    </div>
+                </div>
+                
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-content">
+                        <h4>Do you offer custom furniture?</h4>
+                        <p>Yes! We specialize in custom furniture solutions. Contact us to discuss your specific requirements and get a quote.</p>
+                    </div>
+                </div>
+                
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-content">
+                        <h4>What is your delivery time?</h4>
+                        <p>Standard delivery is 5-7 business days. Custom orders may take 2-4 weeks depending on complexity.</p>
+                    </div>
+                </div>
+                
+                <div class="card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-content">
+                        <h4>Do you provide assembly service?</h4>
+                        <p>Yes, we offer professional assembly service for an additional fee. Our team will ensure your furniture is properly assembled.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section" data-aos="fade-up">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <h2>Find Us</h2>
+                <p>Visit our showroom to see our furniture in person</p>
+            </div>
+            
+            <div style="background: #f8f9fa; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow);">
+                <div style="height: 400px; background: linear-gradient(135deg, #3498db, #2980b9); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                    <div style="text-align: center;">
+                        <i class="fas fa-map-marker-alt" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                        <h3>Interactive Map</h3>
+                        <p>123 Furniture Street, City, State 12345</p>
+                        <button class="btn" style="background: white; color: #3498db; margin-top: 1rem;" onclick="window.open('https://maps.google.com', '_blank')">
+                            Open in Google Maps
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Chaudhary Chairs</h3>
+                    <p>Your trusted partner for premium furniture solutions. We bring comfort, style, and quality to every space.</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="#" style="margin-right: 1rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="margin-right: 1rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="margin-right: 1rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <a href="shop.html?category=office">Office Chairs</a>
+                    <a href="shop.html?category=normal">Normal Chairs</a>
+                    <a href="shop.html?category=daily">Daily Use Chairs</a>
+                    <a href="shop.html?category=outdoor">Outdoor Chairs</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Furniture Street, City, State 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@chaudharychairs.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Chaudhary Chairs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Contact form specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('contact-form');
+            
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                if (validateContactForm()) {
+                    handleContactFormSubmit();
+                }
+            });
+        });
+        
+        function validateContactForm() {
+            let isValid = true;
+            
+            // Validate name
+            const name = document.getElementById('name');
+            const nameError = document.getElementById('name-error');
+            if (name.value.trim().length < 2) {
+                showFieldError(name, nameError, 'Please enter your full name (at least 2 characters)');
+                isValid = false;
+            } else {
+                hideFieldError(name, nameError);
+            }
+            
+            // Validate email
+            const email = document.getElementById('email');
+            const emailError = document.getElementById('email-error');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email.value.trim())) {
+                showFieldError(email, emailError, 'Please enter a valid email address');
+                isValid = false;
+            } else {
+                hideFieldError(email, emailError);
+            }
+            
+            // Validate phone (optional but if provided, should be valid)
+            const phone = document.getElementById('phone');
+            const phoneError = document.getElementById('phone-error');
+            if (phone.value.trim() && !/^[\+]?[1-9][\d]{0,15}$/.test(phone.value.replace(/[\s\-\(\)]/g, ''))) {
+                showFieldError(phone, phoneError, 'Please enter a valid phone number');
+                isValid = false;
+            } else {
+                hideFieldError(phone, phoneError);
+            }
+            
+            // Validate subject
+            const subject = document.getElementById('subject');
+            const subjectError = document.getElementById('subject-error');
+            if (!subject.value) {
+                showFieldError(subject, subjectError, 'Please select a subject');
+                isValid = false;
+            } else {
+                hideFieldError(subject, subjectError);
+            }
+            
+            // Validate message
+            const message = document.getElementById('message');
+            const messageError = document.getElementById('message-error');
+            if (message.value.trim().length < 10) {
+                showFieldError(message, messageError, 'Please enter a message (at least 10 characters)');
+                isValid = false;
+            } else {
+                hideFieldError(message, messageError);
+            }
+            
+            return isValid;
+        }
+        
+        function showFieldError(field, errorElement, message) {
+            field.style.borderColor = '#e74c3c';
+            errorElement.textContent = message;
+            errorElement.classList.add('show');
+        }
+        
+        function hideFieldError(field, errorElement) {
+            field.style.borderColor = '';
+            errorElement.classList.remove('show');
+        }
+        
+        function handleContactFormSubmit() {
+            const formData = new FormData(document.getElementById('contact-form'));
+            const data = Object.fromEntries(formData);
+            
+            // Show loading state
+            const submitBtn = document.querySelector('#contact-form button[type="submit"]');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+            
+            // Simulate form submission
+            setTimeout(() => {
+                showNotification('Thank you for your message! We\'ll get back to you within 24 hours.', 'success');
+                
+                // Reset form
+                document.getElementById('contact-form').reset();
+                
+                // Reset button
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+                
+                // In a real application, you would send the data to a server
+                console.log('Contact form submitted:', data);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
+
